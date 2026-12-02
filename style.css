@@ -1,0 +1,63 @@
+
+body {
+    background-color: #eef2ff;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #26356b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    margin: 12px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    height: 350px;
+    padding: 20px;
+    border: 2px solid #c7d2fe;
+    border-radius: 12px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.card img {
+    display: block;
+    margin: auto;
+    border-radius: 50%;
+}
+
+#profile {
+    border-radius: 12px;
+}
+
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #26356b;
+}
+
+footer {
+    background-color: #26356b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    display: inline;
+}
